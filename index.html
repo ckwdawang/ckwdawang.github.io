@@ -256,22 +256,22 @@
         <div class="proj-head">
           <div class="proj-ico">🐧</div>
           <div>
-            <div class="proj-title">kunlun 测试平台<span class="repo">penglai-MOC-TestPlatform</span></div>
-            <div class="proj-lang">Python · SSH 长连接 · BMC/IPMI</div>
+            <div class="proj-title">蓬莱测试平台<span class="repo">penglai-MOC-TestPlatform</span></div>
+            <div class="proj-lang">Python · FastAPI · SSH 长连接</div>
           </div>
         </div>
-        <p class="proj-desc"><b>服务器 / 存储整机 FCT 自动化测试平台</b>。双链路架构：FCT 单功能用例 + Kingkong(KK) 整机压测，通过 SSH 长连接统一驱动 BMC / OS / 治具 PC，支持 SN 扫码绑定、物料归档与 JUnit + HTML 报告。</p>
-        <div class="tags">
-          <span class="tag">Python 3.9</span>
-          <span class="tag pink">paramiko</span>
-          <span class="tag">FCT / KK 双链路</span>
-          <span class="tag amber">MOC 1.5 / 2.0</span>
-          <span class="tag green">pyc 离线打包</span>
-        </div>
+        <p class="proj-desc"><b>服务器 / 存储整机 FCT 自动化测试平台</b>。面向产线整机测试，把「人工逐项点检 + 手工记录」转变为「一键下发 → 自动执行 → 自动出报告 → 单板可追溯」的闭环流程。</p>
         <div class="demo">
 <span class="c">$</span> python run_test.py <span class="c">--mode both --suite v2.0</span><br>
 <span class="ok">[✓]</span> <span class="out">环境预检通过</span>　<span class="ok">[✓]</span> <span class="out">33 项 FCT 用例</span><br>
 <span class="ok">[✓]</span> <span class="out">KK 整机压测完成</span>　<span class="ok">[✓]</span> <span class="out">HTML 报告 + 物料台账已生成</span>
+        </div>
+        <div class="tags">
+          <span class="tag">Python 3.9</span>
+          <span class="tag pink">FastAPI</span>
+          <span class="tag">FCT / KK 双链路</span>
+          <span class="tag amber">SN 扫码绑定</span>
+          <span class="tag green">SQLite</span>
         </div>
         <a class="proj-link" href="https://github.com/ckwdawang/penglai-MOC-TestPlatform" target="_blank" rel="noopener">查看仓库 <span class="arrow">→</span></a>
       </div>
