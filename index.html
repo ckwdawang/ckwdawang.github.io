@@ -30,7 +30,8 @@
     --shadow-lg:0 20px 50px rgba(74,127,214,.12);
   }
   *{margin:0;padding:0;box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
+  html.lenis, html.lenis body{height:auto;}
+  .lenis.lenis-smooth{scroll-behavior:auto !important;}
   body{
     background:
       radial-gradient(900px 500px at 85% -5%, rgba(127,184,217,.14), transparent 60%),
@@ -440,9 +441,15 @@
 
   // Lenis 平滑滚动
   if(window.Lenis){
-    var lenis = new Lenis({ lerp: 0.1, smoothWheel: true });
+    var lenis = new Lenis({
+      lerp: 0.13,
+      smoothWheel: true,
+      wheelMultiplier: 1.1,
+      touchMultiplier: 1.5
+    });
     function raf(t){ lenis.raf(t); requestAnimationFrame(raf); }
     requestAnimationFrame(raf);
+    document.documentElement.classList.add('lenis','lenis-smooth');
   }
 })();
 </script>
